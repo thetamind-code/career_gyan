@@ -1,0 +1,13 @@
+platform,creator,account_type,home_country,brand,is_tracked,is_own
+instagram,careerwithriya,student_creator,India,careerwithriya,1,0
+instagram,sheenamgautam,student_creator,India,sheenamgautam,1,0
+instagram,hiralsworld,student_creator,India,hiralsworld,1,0
+instagram,gursahibsingh_ca,student_creator,Canada,gursahibsingh,1,0
+instagram,leverageedu,consultancy,India,Leverage Edu,1,0
+instagram,indo_european,consultancy,India,Indo European,1,0
+youtube,Rohit_In_Germany,student_creator,Germany,Rohit In Germany,1,0
+# TO DO (fill in and verify): YouTube and Facebook handles for the brands above.
+# PLACEHOLDER handles for Career Gyan's own accounts: replace with the real ones.
+instagram,careergyan_official,consultancy,India,Career Gyan,1,1
+youtube,careergyan,consultancy,India,Career Gyan,1,1
+facebook,career gyan,consultancy,India,Career Gyan,1,1

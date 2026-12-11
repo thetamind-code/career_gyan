@@ -1,0 +1,16 @@
+# Per-platform viral-discovery thresholds. Tune once real data is in (Settings page edits the DB copy).
+platforms:
+  instagram: {min_views: 500000, window_days: 7, include_long_form: false}
+  facebook:  {min_views: 500000, window_days: 7, include_long_form: false}
+  youtube:   {min_views: 500000, window_days: 7, include_long_form: false}
+presets:
+  strict:  {min_views: 500000, window_days: 7}
+  relaxed: {min_views: 100000, window_days: 30}
+fallback_min_items: 20
+relevance_keyword_threshold: 2.0
+# Documented platform differences (also shown in the UI):
+notes:
+  views: "View counts are defined differently per platform and have changed over time, so raw views are not directly comparable across platforms."
+  likes: "Facebook mainly exposes total reactions; when only reactions exist they are stored in likes with likes_basis=reactions."
+  shares: "Shares are public on Facebook, usually not on Instagram or YouTube. Saves are not public anywhere."
+  youtube: "YouTube has a title and description that carry the hook; Instagram and Facebook rely on the caption and the first seconds."
