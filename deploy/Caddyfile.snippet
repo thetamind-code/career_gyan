@@ -1,0 +1,7 @@
+# Add this block to the Caddyfile that Sampiksha already uses (deploy/Caddyfile in the Sampiksha project),
+# below its existing site block. The DNS A record for uat.thetamindlabs.com must point at the VPS IP.
+# Caddy gets and renews the HTTPS certificate for it automatically.
+uat.thetamindlabs.com {
+	encode gzip
+	reverse_proxy instaveda-web:80
+}
